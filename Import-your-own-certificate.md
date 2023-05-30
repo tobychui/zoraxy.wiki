@@ -27,7 +27,7 @@ Your doing it right if it looks like this:
 ![certfinal](https://github.com/tobychui/zoraxy/assets/110860055/c6fc04b5-b2b2-4af1-84bf-aa420c72e41a)
 ****
 
-Now we need to save our textfile. In the save dialog choose "All files" and save it as domain**.pem**
+Now we need to save our textfile. In the save dialog choose "All files" and save it as domain.**pem**
 The extension is important.
 
 We have now 4 files
