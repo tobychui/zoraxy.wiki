@@ -45,3 +45,12 @@ mDNS Discovery
 ![utilities](https://github.com/tobychui/zoraxy/assets/110860055/8ac89872-2265-4527-8cfc-035d3289300c)
 
 Utilities - change password, set SMTP if you forget it and more!
+
+
+![stats1](https://github.com/tobychui/zoraxy/assets/110860055/3c24f0bf-1594-4cd7-8b7b-0f865e6bc55f)
+
+Statistics
+
+![stats2](https://github.com/tobychui/zoraxy/assets/110860055/78952cb9-9e39-4541-a6a4-4cbe26771f18)
+
+Even more statistics
