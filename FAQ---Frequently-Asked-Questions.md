@@ -64,6 +64,9 @@ ExecStart=/bin/bash /zoraxy/src/start.sh
 [Install]
 WantedBy=multi-user.target
 ```
+Start automaticly Zoraxy with:
+
+`sudo systemctl enable --now zoraxy`
 
 Now status messages can be showed with:
 
