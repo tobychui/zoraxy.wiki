@@ -1,18 +1,22 @@
+
+![LoginPgae](https://github.com/tobychui/zoraxy/assets/24617523/9a9579df-3b40-4943-a933-7b43d35e5d04)
+Single admin Authentication (Support no auth mode if you already have another management router in-front-of Zoraxy)
+
 ![Statuspage](https://github.com/tobychui/zoraxy/blob/main/img/screenshots/0_1.png)
 
-Statuspage with useful informations
+Status Page with useful information
 
 ![Statuspage-statistics](https://github.com/tobychui/zoraxy/blob/main/img/screenshots/0_2.png)
 
-Statuspage statistics 
+Status Page basic statistics 
 
 ![Subdomainproxypage](https://github.com/tobychui/zoraxy/blob/main/img/screenshots/1.png)
 
-Subdomainproxypage 
+Subdomain Proxy
 
 ![Networktools](https://github.com/tobychui/zoraxy/blob/main/img/screenshots/10_1.png)
 
-Networktools - get informations about your network or wake up devices via WOL
+Network Tools - get informations about your network or wake up devices via WOL
 
 ![Web-SSH](https://github.com/tobychui/zoraxy/blob/main/img/screenshots/10_2.png)
 
@@ -24,7 +28,10 @@ Create a new proxy with or without TLS / SSL or basic authentification
 
 ![Proxyroot](https://github.com/tobychui/zoraxy/blob/main/img/screenshots/3.png)
 
-Proxyroot
+Proxy Root
+
+![blacklist](https://github.com/tobychui/zoraxy/assets/24617523/0218e0b3-daa5-4500-9a70-4dce416d0698)
+Access Management Interface
 
 ![tls](https://github.com/tobychui/zoraxy/assets/110860055/a2a0eebe-ee57-4c8e-a912-c4205d2177dd)
 
@@ -33,6 +40,14 @@ TLS / SSL - upload your certificates and manage them
 ![](https://github.com/tobychui/zoraxy/blob/main/img/screenshots/5.png)
 
 Redirect
+
+![zt1](https://github.com/tobychui/zoraxy/assets/24617523/eaaaf797-a119-427c-ab98-f9abf089e32c)
+
+![zt2](https://github.com/tobychui/zoraxy/assets/24617523/8c2bf5ae-c983-4df6-a445-d4ba027067ca)
+
+
+Global Area Network controller (based on ZeroTier)
+
 
 ![](https://github.com/tobychui/zoraxy/blob/main/img/screenshots/7.png)
 
@@ -54,3 +69,6 @@ Statistics
 ![stats2](https://github.com/tobychui/zoraxy/assets/110860055/78952cb9-9e39-4541-a6a4-4cbe26771f18)
 
 Even more statistics
+
+![stats3](https://github.com/tobychui/zoraxy/assets/24617523/267a9b7c-35fe-48a5-90fd-a1607a0be67e)
+And visitor trend analysis
