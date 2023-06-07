@@ -1,3 +1,6 @@
+# On this Page you find answers to often asked questions. If you do not find the information you need, or you have a specific question, then feel free to open a discussion. You found a bug? Then please write an issue with detailed informations!
+
+
 # Transfer Zoraxy / perform Backup / Restore
 
 If you want to move Zoraxy to a new server, or just want to do a backup, this can be easily done.
