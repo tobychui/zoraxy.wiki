@@ -50,6 +50,7 @@ Create systemd-service with
 Put in following lines:
 
 ```
+[Unit]
 Description=Zoraxy Reverse Proxy Server
 #Waits for network to be online
 After=network-online.target
