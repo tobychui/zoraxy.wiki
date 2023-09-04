@@ -14,4 +14,6 @@ Zoraxy is not a drug. Zoraxy is a reverse proxy server with easy to use web UI. 
 As the setup process are always changing with newer versions of Zoraxy, please refer to the README.md file within the repo for more details
 
 ### Beginner Guide 
+[Quick Start Video](https://youtu.be/yYulhS2dF8g)
+
 
