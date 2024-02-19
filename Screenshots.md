@@ -1,74 +1,66 @@
-
-![LoginPgae](https://github.com/tobychui/zoraxy/assets/24617523/9a9579df-3b40-4943-a933-7b43d35e5d04)
-Single admin Authentication (Support no auth mode if you already have another management router in-front-of Zoraxy)
-
-![Statuspage](https://github.com/tobychui/zoraxy/blob/main/img/screenshots/0_1.png)
+Login Page (Support no-auth mode for trusted environment)
+![圖片](https://github.com/tobychui/zoraxy/assets/24617523/d7ef50d6-c944-4395-8759-55c3560b53c8)
 
 Status Page with useful information
-
-![Statuspage-statistics](https://github.com/tobychui/zoraxy/blob/main/img/screenshots/0_2.png)
+![圖片](https://github.com/tobychui/zoraxy/assets/24617523/28cfcb63-978f-4cb0-a902-594d8f6aeabc)
 
 Status Page basic statistics 
+![圖片](https://github.com/tobychui/zoraxy/assets/24617523/549e174a-0749-4c06-94aa-74680bc0f44c)
 
-![Subdomainproxypage](https://github.com/tobychui/zoraxy/blob/main/img/screenshots/1.png)
+Default Site Options
+![圖片](https://github.com/tobychui/zoraxy/assets/24617523/7b2cb01c-d412-4053-88a0-2b78a6557ef2)
 
-Subdomain Proxy
 
-![Networktools](https://github.com/tobychui/zoraxy/blob/main/img/screenshots/10_1.png)
+HTTP Proxy
+![圖片](https://github.com/tobychui/zoraxy/assets/24617523/edcce534-cc16-434d-88ce-c382af24e9bc)
 
-Network Tools - get informations about your network or wake up devices via WOL
+Virtual Directories
+![圖片](https://github.com/tobychui/zoraxy/assets/24617523/7e42a875-2084-4022-8fab-a012f16f3590)
 
-![Web-SSH](https://github.com/tobychui/zoraxy/blob/main/img/screenshots/10_2.png)
+TCP Proxy
+![圖片](https://github.com/tobychui/zoraxy/assets/24617523/998f18c9-d77b-439d-bcd2-cb896c28b953)
+
+
+Network Tools - get information about your network or wake up devices via WOL
+![圖片](https://github.com/tobychui/zoraxy/assets/24617523/7d8076bf-be82-49c2-afa2-fcd436a05b5f)
+
+
 
 Web-SSH - if you want to ssh to your devices
+![圖片](https://github.com/tobychui/zoraxy/assets/24617523/aab2b6eb-9330-4412-b017-f6549f5d4cbf)
 
-![createproxy](https://github.com/tobychui/zoraxy/assets/110860055/33c6ea0b-6054-4da6-b3ad-90078b688bfb)
 
-Create a new proxy with or without TLS / SSL or basic authentification
-
-![Proxyroot](https://github.com/tobychui/zoraxy/blob/main/img/screenshots/3.png)
-
-Proxy Root
-
-![blacklist](https://github.com/tobychui/zoraxy/assets/24617523/0218e0b3-daa5-4500-9a70-4dce416d0698)
-Access Management Interface
-
-![tls](https://github.com/tobychui/zoraxy/assets/110860055/a2a0eebe-ee57-4c8e-a912-c4205d2177dd)
 
 TLS / SSL - upload your certificates and manage them
+![圖片](https://github.com/tobychui/zoraxy/assets/24617523/8a90e1f7-e878-42a1-9014-ae470716fad4)
 
-![](https://github.com/tobychui/zoraxy/blob/main/img/screenshots/5.png)
 
 Redirect
-
-![zt1](https://github.com/tobychui/zoraxy/assets/24617523/eaaaf797-a119-427c-ab98-f9abf089e32c)
-
-![zt2](https://github.com/tobychui/zoraxy/assets/24617523/8c2bf5ae-c983-4df6-a445-d4ba027067ca)
+![圖片](https://github.com/tobychui/zoraxy/assets/24617523/c9c15fbf-1865-4907-bb2e-91773119c4f1)
 
 
 Global Area Network controller (based on ZeroTier)
+![圖片](https://github.com/tobychui/zoraxy/assets/24617523/9d45ee6d-9f4d-420e-a261-c67dccb7a056)
+![圖片](https://github.com/tobychui/zoraxy/assets/24617523/0b9f06f7-8794-4e73-b910-513d7b331f7b)
 
-
-![](https://github.com/tobychui/zoraxy/blob/main/img/screenshots/7.png)
 
 Uptime Monitor - checks if your services are available
+![圖片](https://github.com/tobychui/zoraxy/assets/24617523/13949eca-49fa-4109-9494-96380f82919f)
 
-![](https://github.com/tobychui/zoraxy/blob/main/img/screenshots/8.png)
-
-mDNS Discovery 
-
-![utilities](https://github.com/tobychui/zoraxy/assets/110860055/8ac89872-2265-4527-8cfc-035d3289300c)
 
 Utilities - change password, set SMTP if you forget it and more!
+![圖片](https://github.com/tobychui/zoraxy/assets/24617523/3474b994-3d42-498e-b941-98593c535480)
 
-
-![stats1](https://github.com/tobychui/zoraxy/assets/110860055/3c24f0bf-1594-4cd7-8b7b-0f865e6bc55f)
 
 Statistics
+![圖片](https://github.com/tobychui/zoraxy/assets/24617523/6f004a85-8e5f-4181-97d9-d3c9c773c4f1)
 
-![stats2](https://github.com/tobychui/zoraxy/assets/110860055/78952cb9-9e39-4541-a6a4-4cbe26771f18)
+
 
 Even more statistics
+![圖片](https://github.com/tobychui/zoraxy/assets/24617523/4ef8cab6-397d-456c-9cb4-18cb58b227b1)
 
-![stats3](https://github.com/tobychui/zoraxy/assets/24617523/267a9b7c-35fe-48a5-90fd-a1607a0be67e)
+
 And visitor trend analysis
+![圖片](https://github.com/tobychui/zoraxy/assets/24617523/ebf930dd-95e2-41e1-ae92-95e672f9ae7a)
+
