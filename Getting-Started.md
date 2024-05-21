@@ -1,5 +1,7 @@
 Here is a quick tutorial to get your Zoraxy up and running to serve your self-hosted site.
 
+If you have having issue with the docker version of Zoraxy, see [here](https://github.com/tobychui/zoraxy/wiki/Zoraxy-in-Docker-with-Portainer-and-Nginx-as-examples).
+
 ## 1. Get Zoraxy
 Visit the [release page](https://github.com/tobychui/zoraxy/releases/) and get Zoraxy that matches your server's OS and CPU architecture. 
 
