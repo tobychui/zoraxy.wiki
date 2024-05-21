@@ -1,4 +1,4 @@
-In this tutorial, the most fundemtnal uses of Zoraxy will be introduce. 
+Here is a quick tutorial to get your Zoraxy up and running to serve your self-hosted site.
 
 ## 1. Get Zoraxy
 Visit the release page and get Zoraxy that matches your server's OS and CPU architecture. 
