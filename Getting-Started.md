@@ -1,7 +1,7 @@
 Here is a quick tutorial to get your Zoraxy up and running to serve your self-hosted site.
 
 ## 1. Get Zoraxy
-Visit the release page and get Zoraxy that matches your server's OS and CPU architecture. 
+Visit the [release page](https://github.com/tobychui/zoraxy/releases/) and get Zoraxy that matches your server's OS and CPU architecture. 
 
 **For those who are not experience with networking in dockerized environment, DO NOT use the docker version. Most of the Zoraxy functions are automated based on different kind of protocol sniffing logics and usually require direct access to the networking interface and original (unmodified) request. Zoraxy will still works in docker with incorrect network settings, but you might see unexpected routing / access control behavior or incorrect statistics.** 
 
