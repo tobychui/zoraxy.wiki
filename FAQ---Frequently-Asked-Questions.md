@@ -24,7 +24,8 @@ services:
        - /var/run/docker.sock:/var/run/docker.sock
 
      environment:
-        ARGS: '-noauth=true'
+       PORT: "8000"
+       FASTGEOIP: "true"
 
 ```
 
