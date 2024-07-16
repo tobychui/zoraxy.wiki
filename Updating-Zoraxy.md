@@ -39,12 +39,15 @@ The automatic update system was introduced in v3.0.8 but it has some issue with 
 2. Pull the image of `zoraxy:latest` from docker hub
 3. Start the container and stop if after it has started for around 5 minutes. This will give enough time for the upgrader to update the system to the latest config format. 
 4. Open the volume used by the container. If you are using Portainer, you can find the "Browse" button next to the volume id.
+
 ![圖片](https://github.com/user-attachments/assets/40f9e318-f348-4aa5-8914-58faa475e62b)
 
 5. Download the config file
+
 ![圖片](https://github.com/user-attachments/assets/a51a7a32-52f6-40cb-aa1f-c207e402e363)
 
 6. Open with a text editor like Notepad++. Fill in the missing "OriginIpOrDomain" filed under "ActiveOrigins" (if upgrade failed, this field will be empty string)
+
 ![圖片](https://github.com/user-attachments/assets/0e6aefc5-ad6f-421e-8195-3e86a2734d7c)
 
 7. Save and upload it to the volume to replace the original file.
