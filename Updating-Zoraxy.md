@@ -33,10 +33,10 @@ If you are running Zoraxy on Windows, you can easily download and overwrite the 
 ## Updating Zoraxy (Docker)
 
 ### Updating to v3.0.9
-The automatic update system was introduced in v3.0.7 but it has some issue with docker installations. The following guide helps you to manually patch a few files for updating from pre-v3.0.8 versions of Zoraxy
+The automatic update system was introduced in v3.0.8 but it has some issue with docker installations. The following guide helps you to manually patch a few files for updating from pre-v3.0.8 versions of Zoraxy
 
 1. Backup all config files under `./conf/`
-2. Pull the image of `zoraxy:laterst` from docker hub
+2. Pull the image of `zoraxy:latest` from docker hub
 3. Start the container and stop if after it has started for around 5 minutes. This will give enough time for the upgrader to update the system to the latest config format. 
 4. Open the volume used by the container. If you are using Portainer, you can find the "Browse" button next to the volume id.
 ![圖片](https://github.com/user-attachments/assets/40f9e318-f348-4aa5-8914-58faa475e62b)
