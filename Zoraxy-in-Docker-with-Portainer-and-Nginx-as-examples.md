@@ -42,6 +42,7 @@ services:
      volumes:
        - ./config:/opt/zoraxy/config/
        - /var/run/docker.sock:/var/run/docker.sock
+       - /etc/localtime:/etc/localtime:ro
 
      environment:
        PORT: "8000"
