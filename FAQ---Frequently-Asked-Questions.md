@@ -41,8 +41,7 @@ Create systemd-service file with
 
 Put in following lines:
 
-```
-  GNU nano 7.2                                    /etc/systemd/system/zoraxy.service                                              
+```                               
 [Unit]
 Description=Zoraxy Service
 After=network.target
