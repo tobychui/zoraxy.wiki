@@ -35,20 +35,20 @@ services:
     restart: unless-stopped
 
     ports:
-      - 80:80
+      - 88:80
       - 443:443
       - 8005:8000/tcp
 
-     volumes:
+    volumes:
        - ./config:/opt/zoraxy/config/
        - /var/run/docker.sock:/var/run/docker.sock
        - /etc/localtime:/etc/localtime:ro
 
-     environment:
+    environment:
        PORT: "8000"
        FASTGEOIP: "true"
 
-     networks:
+    networks:
        zoraxynet:
 
 networks:
