@@ -1,5 +1,5 @@
 # Tinyauth / Voidauth and Zoraxy
-Tinyauth is not offical supported by Zoraxy, but somehow our smart users have figure out a way to make it work. 
+Tinyauth is not officially supported by Zoraxy, but somehow our smart users have figure out a way to make it work. 
 
 ### Disclaimer
 This wiki page is provided as is. Zoraxy do not officially support Tinyauth in anyway, and compatibility might break if the forward-auth owner decided to upgrade the implementation. Please use it with your own risk. 
