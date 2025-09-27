@@ -3,7 +3,7 @@
 In case you have forgotten your password, there are a few ways you can reset password in Zoraxy.
 
 ### Reset Password Email
-If you have correctly setup your SMTP account, when you click "Reset Password" on the login interface, you should be able to recive an email for reset password link and token. Enter the token and password in the reset password page (Require direct IP access, the URL is different depends on where you host your Zoraxy and its IP address, e.g. `http://192.168.0.100:8000/reset.html`), then you should be able to update your password to the newly entered one.
+If you have correctly setup your SMTP account, when you click "Reset Password" on the login interface, you should be able to receive an email for reset password link and token. Enter the token and password in the reset password page (Require direct IP access, the URL is different depends on where you host your Zoraxy and its IP address, e.g. `http://192.168.0.100:8000/reset.html`), then you should be able to update your password to the newly entered one.
 
 
 ### Remove Auth table in database
