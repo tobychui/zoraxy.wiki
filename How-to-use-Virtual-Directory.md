@@ -53,5 +53,5 @@ Here are a few things you can try
 3. Take a break, have a cup of coffee (or Tea, if you are from UK) and come back later to see if someone asked the same question as you do but eventually get it working and shared his / her solution
 4. Open a help issue (as a last resort) 
 
-## Why you need to repeat so many time Zoraxy Virtual Directory is not Nginx Location?
+## Why you need to repeat so many time ZORAXY VIRTUAL DIRECTORY IS NOT NGINX LOCATION?
 Because this is the number one help issue on Zoraxy Github that ask why a path not working in Zoraxy. This wiki page is here to help solve the problem and most of the time, people just assume they are identical and configure the wrong settings. 
