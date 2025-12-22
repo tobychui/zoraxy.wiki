@@ -10,7 +10,7 @@ Zoraxy reverse proxy fails to connect to OPNsense's web interface with a **400 B
 
 Add this line to `/usr/local/etc/inc/plugins.inc.d/webgui.inc` roughly after line 488, after the debug options:
 
-``bash
+```bash
 server.http-parseopts = ( "method-get-body" => "enable" )
 ```
 
