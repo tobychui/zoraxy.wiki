@@ -16,6 +16,8 @@ cd C:\MY\ZORAXY\INSTALL\FOLDER\
 zoraxy.exe -reset_ac
 ```
 
+After the command execute and exited, restart zoraxy and visit the webmin panel. You should see a new account create interface again. 
+
 ### Remove Auth table in database
 If you do not have SMTP account setup, you can remove the auth table in the database using tools like [boltbrowser](https://github.com/br0xen/boltbrowser). Locate and delete the "auth" table within the database (database file commonly located at `/sys.db`) and restart Zoraxy. You should be able to see the new account setup interface.
 
